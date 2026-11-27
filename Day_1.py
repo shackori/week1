@@ -1,0 +1,5 @@
+My_name = input("What is your name? ")
+favourite_food = input("What is your favourite food? ")
+school = input("What school do you go to? ")
+age = input("What is your age? ")
+print("My name is " + My_name + ". I am " + age + " years old. I go to " + school + " and my favourite food is " + favourite_food + ".")
